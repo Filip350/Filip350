@@ -1,5 +1,4 @@
-## Hi there 👋
-
+[Learning Log](https://filip350.github.io/learning_log/projekty.html) — an ongoing record of what I'm learning, building and exploring.
 <!--
 **Filip350/Filip350** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
