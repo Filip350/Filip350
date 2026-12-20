@@ -1,4 +1,4 @@
-[Learning Log](https://filip350.github.io/learning_log/projekty.html) — mój publiczny brudnopis: notatki, eksperymenty, problemy i próby ich rozwiązania.
+[Learning Log](https://filip350.github.io/learning_log/) — mój publiczny brudnopis, notatki, eksperymenty, problemy i próby ich rozwiązania.
 <!--
 **Filip350/Filip350** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
